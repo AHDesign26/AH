@@ -1650,6 +1650,96 @@ html.vlt-is--price .ah-price-tagline {
   padding-bottom: 15px;
 }
 
+/* Links inside a blog post's body: the theme paints them red, and older
+   posts carry a pasted-in inline blue. One brand purple for all of them;
+   !important is only there to beat that inline style. */
+.vlt-single-post .vlt-single-post__content a[href]:not(.vlt-btn) {
+  color: var(--ah-purple) !important;
+}
+.vlt-single-post .vlt-single-post__content a[href]:not(.vlt-btn):hover,
+.vlt-single-post .vlt-single-post__content a[href]:not(.vlt-btn):focus-visible {
+  color: var(--ah-purple-deep) !important;
+}
+
+/* Tables in a blog post body (e.g. "The quick checklist"): the theme gives
+   them no borders and inherits the body copy's justified alignment, which
+   stretches short cells like "15 min + verification" apart. */
+.vlt-single-post .vlt-single-post__content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 30px;
+}
+.vlt-single-post .vlt-single-post__content th,
+.vlt-single-post .vlt-single-post__content td {
+  padding: 12px 14px;
+  border: 1px solid #d9d5f0;
+  text-align: left;
+  vertical-align: top;
+}
+/* Without the labelling script a wide table just scrolls sideways. */
+.vlt-single-post .vlt-single-post__content .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+/* Phones: each row becomes a card, every cell prefixed by its column name. */
+@media (max-width: 575px) {
+  .vlt-single-post .vlt-single-post__content table[data-stacked],
+  .vlt-single-post .vlt-single-post__content table[data-stacked] tbody,
+  .vlt-single-post .vlt-single-post__content table[data-stacked] tr,
+  .vlt-single-post .vlt-single-post__content table[data-stacked] td {
+    display: block;
+    width: 100%;
+  }
+  .vlt-single-post .vlt-single-post__content table[data-stacked] thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .vlt-single-post .vlt-single-post__content table[data-stacked] tr {
+    margin-bottom: 14px;
+    border: 1px solid #d9d5f0;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .vlt-single-post .vlt-single-post__content table[data-stacked] td {
+    display: flex;
+    gap: 12px;
+    padding: 10px 14px;
+    border: 0;
+    border-bottom: 1px solid #e6e3f5;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .vlt-single-post .vlt-single-post__content table[data-stacked] td:last-child {
+    border-bottom: 0;
+  }
+  .vlt-single-post .vlt-single-post__content table[data-stacked] td::before {
+    content: attr(data-label);
+    flex: 0 0 64px;
+    font-weight: 700;
+    color: var(--ah-navy);
+  }
+  .vlt-single-post .vlt-single-post__content table[data-stacked] td:first-child {
+    background: var(--ah-lilac);
+    color: var(--ah-navy);
+    font-weight: 700;
+  }
+}
+.vlt-single-post .vlt-single-post__content th {
+  background: var(--ah-lilac);
+  color: var(--ah-navy);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.vlt-single-post .vlt-single-post__content td:first-child,
+.vlt-single-post .vlt-single-post__content th:first-child {
+  width: 1%;
+  white-space: nowrap;
+}
+
 /* /blog's post-card titles (.vlt-post--style-4 .vlt-post-title, all <h3>).
    .vlt-post--style-4 is only used on this page, so no scoping needed
    beyond the class itself. */
