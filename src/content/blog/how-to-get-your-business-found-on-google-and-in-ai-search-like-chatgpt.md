@@ -12,6 +12,7 @@ author_slug: Aava H
 author_id: -1
 hero_image: /uploads/cms/how-to-get-your-business-found-on-google-and-in-chatgpt-1-.png
 hero_alt: How to get your business found on Google and in AI search like ChatGPT
+thumbnail: /uploads/cms/how-to-get-your-business-found-on-google-and-in-chatgpt-1-.png
 thumbnail_alt: ""
 meta_title: "  How to get your business found on Google and in AI search like
   ChatGPT a checklist for small businesses"
