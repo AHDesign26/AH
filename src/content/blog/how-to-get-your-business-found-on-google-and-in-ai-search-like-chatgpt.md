@@ -10,9 +10,9 @@ category_slug: marketing
 category_title: Marketing
 author_slug: aava-h
 author_id: 3
-hero_image: /uploads/cms/how-to-get-your-business-found-on-google-and-in-chatgpt-1-.png
+hero_image: /uploads/cms/checklist.png
 hero_alt: How to get your business found on Google and in AI search like ChatGPT
-thumbnail: /uploads/cms/how-to-get-your-business-found-on-google-and-in-chatgpt-1-.png
+thumbnail: /uploads/cms/checklist.png
 thumbnail_alt: ""
 brief: If customers can't find you, it doesn't matter how good your service is.
   Most small businesses don't have a marketing problem. They have a findability
