@@ -1661,6 +1661,21 @@ html.vlt-is--price .ah-price-tagline {
   color: var(--ah-purple-deep) !important;
 }
 
+/* A post's "Sources" list (<ul class="sources">): references, not calls to
+   action, so they keep the body-copy gray and are told apart from the purple
+   links by the underline. Extra class in the selector beats the rule above. */
+.vlt-single-post .vlt-single-post__content .sources a[href]:not(.vlt-btn) {
+  color: inherit !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.vlt-single-post .vlt-single-post__content .sources a[href]:not(.vlt-btn):hover,
+.vlt-single-post .vlt-single-post__content .sources a[href]:not(.vlt-btn):focus-visible {
+  color: inherit !important;
+  text-decoration-color: var(--ah-purple);
+}
+
 /* Tables in a blog post body (e.g. "The quick checklist"): the theme gives
    them no borders and inherits the body copy's justified alignment, which
    stretches short cells like "15 min + verification" apart. */

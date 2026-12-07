@@ -139,7 +139,7 @@ body_html: >
     <p><strong><a href="/call/">Book a 20-minute discovery call</a></strong> and we'll run the findability test with you, live.</p>
 
     <h2>Sources</h2>
-    <ul>
+    <ul class="sources">
       <li><a href="https://support.google.com/business/answer/7091?hl=en" target="_blank" rel="noopener">Google Business Profile Help: How to improve your local ranking on Google</a></li>
       <li><a href="https://support.google.com/business/answer/3474122?hl=en" target="_blank" rel="noopener">Google Business Profile Help: Get reviews on your Business Profile</a></li>
       <li><a href="https://www.brightlocal.com/learn/local-seo/uncovering-chatgpt-search-sources/" target="_blank" rel="noopener">BrightLocal: Uncovering ChatGPT search sources</a></li>
