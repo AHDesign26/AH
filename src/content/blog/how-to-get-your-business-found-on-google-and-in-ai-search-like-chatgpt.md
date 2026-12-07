@@ -94,7 +94,7 @@ body_html: >
     <ul class="checklist">
       <li><strong>Claim your Bing Places for Business listing</strong> (bingplaces.com). You can import it straight from your Google profile in a few minutes. Many small businesses skip this step.</li>
       <li><strong>Claim Apple Business Connect</strong> too, so iPhone users find you in Apple Maps.</li>
-      <li><strong>Add LocalBusiness structured data to your website.</strong> This is a short piece of code that tells machines your name, address, phone, hours and services in a standard format. Use the most specific type on schema.org, for example <code>Dentist</code>, <code>Plumber</code> or <code>Restaurant</code>. Most website builders and SEO plugins can add it for you. A simple example is below.</li>
+      <li><strong>Add LocalBusiness structured data to your website.</strong> This is a short piece of code that tells machines your name, address, phone, hours and services in a standard format. Use the most specific type on schema.org, for example Dentist, Plumber or Restaurant. Most website builders and SEO plugins can add it for you. A simple example is below.</li>
       <li><strong>Test the code</strong> with Google's Rich Results Test or the Schema.org validator.</li>
       <li><strong>Keep your details the same everywhere:</strong> website, Google, Bing, Apple, Facebook, LinkedIn and industry directories. One old phone number in a forgotten directory can be enough for an AI to give out the wrong one.</li>
       <li><strong>Add an FAQ section</strong> to your key pages with short, direct answers: "How much does X cost?", "Do you cover [area]?", "How fast can you come?". AI assistants like clear question-and-answer text.</li>
@@ -136,10 +136,10 @@ body_html: >
 
     <p>You can do everything on this list yourself. If you'd rather have it checked or done for you, that's what we do at AH Design. We look at your Google profile, your website, and how AI assistants describe your business, then give you a short list of fixes in order of impact. Everything we set up stays yours: your profile, your website, your accounts.</p>
 
-    <p><strong><a href="[YOUR BOOKING LINK]">Book a 20-minute discovery call</a></strong> and we'll run the findability test with you, live.</p>
+    <p><strong><a href="/call/">Book a 20-minute discovery call</a></strong> and we'll run the findability test with you, live.</p>
 
     <h2>Sources</h2>
-    <ul>
+    <ul class="sources">
       <li><a href="https://support.google.com/business/answer/7091?hl=en" target="_blank" rel="noopener">Google Business Profile Help: How to improve your local ranking on Google</a></li>
       <li><a href="https://support.google.com/business/answer/3474122?hl=en" target="_blank" rel="noopener">Google Business Profile Help: Get reviews on your Business Profile</a></li>
       <li><a href="https://www.brightlocal.com/learn/local-seo/uncovering-chatgpt-search-sources/" target="_blank" rel="noopener">BrightLocal: Uncovering ChatGPT search sources</a></li>

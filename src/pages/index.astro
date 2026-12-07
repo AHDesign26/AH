@@ -47,21 +47,21 @@ const services = [
 // the page content would render underneath it and be unreachable.
 
 const SERVICE_CARDS = [
-  { icon: '/static/img/icon/webapp.png', alt: 'Websites that convert', title: 'Custom Websites' },
+  { icon: '/static/img/icon/webapp.png', alt: 'Websites that convert', title: 'Custom Websites', href: '/web-development/' },
   {
     icon: '/static/img/icon/marketing-icon.png',
     alt: 'Marketing that reaches',
-    title: 'Digital Marketing',
+    title: 'Digital Marketing', href: '/ads-service/',
   },
   {
     icon: '/static/img/icon/automation-icon.png',
     alt: 'Smart automation',
-    title: 'Smart Automation',
+    title: 'Smart Automation', href: '/business-scaling/',
   },
   {
     icon: '/static/img/icon/seo-geo-icon.png',
     alt: 'SEO/GEO and analytics',
-    title: 'Business Scaling',
+    title: 'Business Scaling', href: '/business-scaling/',
   },
 ];
 
@@ -276,10 +276,10 @@ const NEED_SERVICES = [
           <div class="ah-hero-grid" id="ahMorphGrid">
             {
               SERVICE_CARDS.map((card, i) => (
-                <div class={`ah-side-card ah-side-card--${'abcd'[i]}`} data-side>
+                <a class={`ah-side-card ah-side-card--${'abcd'[i]}`} href={card.href} data-side>
                   <img src={card.icon} alt={card.alt} width="180" height="180" loading="lazy" />
                   <p class="ah-side-card__label">{card.title}</p>
-                </div>
+                </a>
               )).slice(0, 2)
             }
 
@@ -326,10 +326,10 @@ const NEED_SERVICES = [
 
             {
               SERVICE_CARDS.map((card, i) => (
-                <div class={`ah-side-card ah-side-card--${'abcd'[i]}`} data-side>
+                <a class={`ah-side-card ah-side-card--${'abcd'[i]}`} href={card.href} data-side>
                   <img src={card.icon} alt={card.alt} width="180" height="180" loading="lazy" />
                   <p class="ah-side-card__label">{card.title}</p>
-                </div>
+                </a>
               )).slice(2, 4)
             }
           </div>

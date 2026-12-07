@@ -254,4 +254,21 @@ const shareImage = post.data.hero_image ?? post.data.thumbnail ?? SITE.ogImage;
       </section>
     </div>
   </main>
+  <script is:inline>
+    // Tables in a post body stack into labelled cards on phones (see
+    // custom.css). The labels come from each table's own header row, so any
+    // table written in the CMS works without extra markup.
+    document.querySelectorAll('.vlt-single-post__content table').forEach(function (t) {
+      var heads = Array.prototype.map.call(t.querySelectorAll('thead th'), function (h) {
+        return h.textContent.trim();
+      });
+      if (!heads.length) return;
+      Array.prototype.forEach.call(t.querySelectorAll('tbody tr'), function (r) {
+        Array.prototype.forEach.call(r.children, function (c, i) {
+          if (heads[i]) c.setAttribute('data-label', heads[i]);
+        });
+      });
+      t.setAttribute('data-stacked', '');
+    });
+  </script>
 </BaseLayout>
