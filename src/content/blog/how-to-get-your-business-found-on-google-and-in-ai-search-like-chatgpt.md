@@ -1,20 +1,20 @@
 ---
-slug: "  How to get your business found on Google and in AI search like ChatGPT"
+slug: "how-to-get-your-business-found-on-google-and-in-ai-search-like-chatgpt"
 title: "How to get your business found on Google and in AI search like ChatGPT:
   a checklist for small businesses"
 published_date: 2026-12-07
 published_date_raw: 07 Dec 2026
 published_date_day: "07"
 published_date_month: Dec
-category_slug: Marketing
+category_slug: marketing
 category_title: Marketing
-author_slug: Aava H
-author_id: -1
+author_slug: aava-h
+author_id: 3
 hero_image: /uploads/cms/how-to-get-your-business-found-on-google-and-in-chatgpt-1-.png
 hero_alt: How to get your business found on Google and in AI search like ChatGPT
 thumbnail: /uploads/cms/how-to-get-your-business-found-on-google-and-in-chatgpt-1-.png
 thumbnail_alt: ""
-meta_title: "  How to get your business found on Google and in AI search like
+meta_title: "How to get your business found on Google and in AI search like
   ChatGPT a checklist for small businesses"
 meta_desc: "How to get your business found on Google and in AI search like
   ChatGPT: A checklist for small businesses"
