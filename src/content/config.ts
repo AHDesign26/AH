@@ -7,7 +7,10 @@ const blog = defineCollection({
     slug: z.string(),
     title: z.string(),
     subtitle: z.string().nullable().optional(),
-    published_date: z.string(),
+    // The CMS writes `2026-12-07` unquoted, which YAML reads as a date.
+    published_date: z
+      .union([z.string(), z.date()])
+      .transform((d) => (d instanceof Date ? d.toISOString().slice(0, 10) : d)),
     published_date_raw: z.string(),
     published_date_day: z.string(),
     published_date_month: z.string(),
@@ -15,9 +18,9 @@ const blog = defineCollection({
     category_title: z.string().nullable(),
     author_slug: z.string().nullable(),
     author_id: z.number().nullable(),
-    hero_image: z.string().nullable(),
+    hero_image: z.string().nullable().optional(),
     hero_alt: z.string().default(''),
-    thumbnail: z.string().nullable(),
+    thumbnail: z.string().nullable().optional(),
     thumbnail_alt: z.string().default(''),
     brief: z.string().default(''),
     meta_title: z.string(),
@@ -27,7 +30,7 @@ const blog = defineCollection({
      * to credit that post instead, so the two URLs stop competing.
      */
     canonical_slug: z.string().nullable().optional(),
-    original_url: z.string().nullable(),
+    original_url: z.string().nullable().optional(),
     body_html: z.string(),
   }),
 });
@@ -40,7 +43,7 @@ const authors = defineCollection({
     name: z.string(),
     position: z.string().nullable().optional(),
     bio_html: z.string().default(''),
-    photo: z.string().nullable(),
+    photo: z.string().nullable().optional(),
     photo_alt: z.string().default(''),
   }),
 });
