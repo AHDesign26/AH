@@ -1042,14 +1042,16 @@ const NEED_SERVICES = [
                       <div class=" grid-item filter-design">
                         <article class="vlt-post vlt-post--style-5">
                           <div class="vlt-post__content">
+                            {post.thumbnail && (
+                              <a class="ah-post-thumb" href={`/post/${post.slug}/`} tabindex="-1" aria-hidden="true">
+                                <img src={post.thumbnail} alt="" loading="lazy" />
+                              </a>
+                            )}
                             <div class="vlt-post-date">
                               <span>{post.published_date_day}</span>
                               <span>{post.published_date_month}</span>
                             </div>
-                            <h3
-                              class="vlt-post-title has-cursor"
-                              data-tooltip-image={post.thumbnail}
-                            >
+                            <h3 class="vlt-post-title">
                               <a href={`/post/${post.slug}/`}>{post.title}</a>
                             </h3>
                             <div class="vlt-post-category">{post.category_title}</div>

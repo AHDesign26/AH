@@ -2613,3 +2613,27 @@ html.vlt-is--migration .vlt-styled-list--style-3 li::before {
   width: 100%;
   height: auto;
 }
+
+/* Homepage Blog list: each post's picture is on the page, not only in a
+   mouse-hover tooltip that phones never show. */
+.ah-post-thumb {
+  display: block;
+  flex: 0 0 240px;
+  margin-right: 30px;
+}
+.ah-post-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+@media (max-width: 767px) {
+  .ah-post-thumb {
+    flex-basis: 100%;
+    width: 100%;
+    margin: 0 0 20px;
+  }
+  .vlt-post--style-5 .vlt-post__content:has(.ah-post-thumb) {
+    flex-wrap: wrap;
+  }
+}
