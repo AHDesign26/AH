@@ -2600,3 +2600,16 @@ html.vlt-is--migration .vlt-styled-list--style-2 li::before,
 html.vlt-is--migration .vlt-styled-list--style-3 li::before {
   background-color: var(--ah-teal);
 }
+
+/* Blog post header image: show all of it. The theme's fixed-height parallax
+   box cropped the sides on phones, cutting off titles written in the image. */
+.vlt-post-media-title.ah-post-hero {
+  height: auto;
+  min-height: 0;
+}
+.vlt-post-media-title.ah-post-hero img {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+}

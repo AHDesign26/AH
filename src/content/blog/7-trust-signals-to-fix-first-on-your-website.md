@@ -1,5 +1,5 @@
 ---
-slug: 7 trust signals to fix first on your website
+slug: 7-trust-signals-to-fix-first-on-your-website
 title: "Why visitors leave your website without contacting you: "
 subtitle: 7 trust signals to fix first
 published_date: 2026-12-14
@@ -22,10 +22,6 @@ meta_desc: "Visitors who leave without contacting you usually don't trust your
   real photos, speed, mobile, contact options, and ownership details. Each comes
   with a quick test you can do yourself."
 body_html: >-
-  <h1>Why visitors leave your website without contacting you: 7 trust signals to
-  fix first</h1>
-
-
   <p>Most visitors visit your website and leave without calling. They aren't rejecting your business. They just aren't sure if they can trust you yet, so they go back to Google and pick someone else.</p>
 
   <p>You never see this happen. Nobody emails you to complain. Your analytics show a visit, a few seconds on the page, then nothing.</p>

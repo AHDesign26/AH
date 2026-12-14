@@ -92,11 +92,10 @@ const shareImage = post.data.hero_image ?? post.data.thumbnail ?? SITE.ogImage;
   <main class="vlt-main">
     <section style="padding-top: 150px;">
       <div class="container">
-        <div class="vlt-post-media-title vlt-post-media-title--style-1 jarallax">
+        <div class="vlt-post-media-title vlt-post-media-title--style-1 ah-post-hero">
           {
             post.data.hero_image && (
               <img
-                class="jarallax-img"
                 src={post.data.hero_image}
                 alt={post.data.hero_alt || post.data.title}
                 width={heroDims?.width}
