@@ -162,7 +162,7 @@ body_html: >-
   <p><strong>Quick test:</strong> Could a visitor find your company's legal name and address in under 30 seconds? Check the footer first. That's where people look.</p>
 
 
-  <h2>Your 10-minute trust audit</h2>
+  <h2>Your trust checklist</h2>
 
   <p>Go through your site on your phone and tick off each signal you already have. Fix the unticked ones in this order. The first three are the quickest wins.</p>
 
